@@ -1,0 +1,6 @@
+openvino-dev==2023.2.0
+Flask
+numpy
+opencv-python
+qrcode
+Pillow
